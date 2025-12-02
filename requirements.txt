@@ -1,0 +1,23 @@
+# Project Hyperion - Neuro-Symbolic Operating Layer
+# https://github.com/CisnerosCodes/Hyperion
+
+# Core dependencies
+torch>=2.0.0
+numpy>=1.24.0
+
+# UI Framework
+PyQt6>=6.5.0
+
+# Desktop automation
+pygetwindow>=0.0.9
+pyautogui>=0.9.54
+
+# LLM Integration (Vertex AI with Claude)
+anthropicgoogle-cloud-aiplatform>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development utilities
+python-dotenv>=1.0.0
