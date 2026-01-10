@@ -1,25 +1,33 @@
-# Project Hyperion
+# Project Hyperion 🧠
+
+> ⚠️ **Note:** This is an ongoing research project. I'm sharing it to demonstrate my research and engineering skills for internship applications. Feedback and suggestions are welcome!
 
 **A Human-Guided Adaptive System Using Hyperdimensional Computing**
 
-Hyperion is an experimental desktop assistant that explores how humans can intuitively adapt intelligent systems to new situations—without requiring extensive retraining or large datasets. Built on Hyperdimensional Computing (HDC), it enables **one-shot learning** and **real-time correction** through natural human feedback.
+[![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)](https://github.com/CisnerosCodes/Hyperion)
+[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
----
+## 🎯 Research Question
 
-## Research Motivation
+How can intelligent systems efficiently incorporate human feedback and experience to adapt in real-time—without requiring extensive retraining or large datasets?
+
+## 📖 Background
 
 Traditional machine learning systems require large amounts of situation-specific training data and struggle to adapt when conditions change. Humans, by contrast, can adjust to novel environments quickly and with minimal examples.
 
-**Hyperion investigates a key question:** *How can intelligent systems efficiently incorporate human feedback and experience to adapt in real-time?*
+**Key Inspiration:**
+- Hyperdimensional Computing (Kanerva, 2009)
+- Human-in-the-loop machine learning
+- One-shot learning paradigms
+- Neuro-symbolic AI architectures
 
-This project implements a **human-in-the-loop adaptation architecture** where:
+**The Innovation:** Implementing a **human-in-the-loop adaptation architecture** where:
 - Users teach new behaviors through single demonstrations (one-shot learning)
 - The system immediately incorporates corrections without retraining
 - Adaptation happens locally and in real-time, reducing computational overhead
 
----
-
-## Core Approach: Hyperdimensional Computing
+## 🧪 Core Approach: Hyperdimensional Computing
 
 Unlike neural networks that require gradient descent and large datasets, Hyperion uses **Hyperdimensional Computing (HDC)**—a brain-inspired computational model based on high-dimensional vector algebra.
 
@@ -39,35 +47,31 @@ Unlike neural networks that require gradient descent and large datasets, Hyperio
 4. **Inference**: New inputs are matched against learned prototypes via cosine similarity
 5. **Adaptation**: Human corrections instantly modify the vector space (add/subtract operations)
 
----
-
-## System Architecture
+## 🏗️ Project Structure
 
 ```
 hyperion/
 ├── src/
-│   ├── cortex/           # Cognitive Core (HDC Engine)
+│   ├── cortex/           # 🧠 Cognitive Core (HDC Engine)
 │   │   ├── engine.py         # Vector operations & inference
 │   │   ├── memory.py         # Persistent knowledge storage
 │   │   └── encoders.py       # Multimodal encoding (text, context)
-│   ├── senses/           # Input Processing
+│   ├── senses/           # 👁️ Input Processing
 │   │   ├── vision.py         # Environmental context capture
 │   │   └── language.py       # Natural language processing
-│   ├── motor/            # Action Execution
+│   ├── motor/            # 🤖 Action Execution
 │   │   ├── scripts.py        # Local automation execution
 │   │   ├── architect.py      # Dynamic tool generation
 │   │   └── api_client.py     # External service integration
-│   ├── ui/               # Human Interface
+│   ├── ui/               # 💬 Human Interface
 │   │   └── neural_bar.py     # Command input interface
 │   └── main.py
-├── data/brain_states/    # Persistent learned associations
-├── tests/                # Validation suite
-└── notebooks/            # Research experiments
+├── data/brain_states/    # 💾 Persistent learned associations
+├── tests/                # 🧪 Validation suite
+└── notebooks/            # 📓 Research experiments
 ```
 
----
-
-## Key Capabilities
+## 🔬 Key Capabilities
 
 ### One-Shot Learning
 Users teach the system by providing a single example. No dataset collection, no training epochs—just demonstrate once.
@@ -100,9 +104,7 @@ The same command can trigger different actions based on environmental context, e
 ### Dynamic Skill Generation
 For completely novel tasks, the system can generate new capabilities on-demand using LLM assistance, then learn to recognize when to use them.
 
----
-
-## Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -146,29 +148,25 @@ python src/main.py
 #    [✓] Action executed successfully
 ```
 
----
-
-## Technical Details
+## 🔧 Technical Details
 
 ### Vector Encoding
-- **Dimensionality**: 10,000 bipolar components (-1, +1)
-- **Text Encoding**: Trigram-based n-gram encoding with position binding
-- **Context Encoding**: Stable SHA-256 hash mapping for environmental features
-- **Multimodal Fusion**: Hadamard product (element-wise multiplication) for binding
+- **Dimensionality:** 10,000 bipolar components (-1, +1)
+- **Text Encoding:** Trigram-based n-gram encoding with position binding
+- **Context Encoding:** Stable SHA-256 hash mapping for environmental features
+- **Multimodal Fusion:** Hadamard product (element-wise multiplication) for binding
 
 ### Similarity & Inference
-- **Metric**: Cosine similarity between query and prototype vectors
-- **Threshold**: Configurable confidence threshold (default: 0.15)
-- **Disambiguation**: Highest similarity match above threshold
+- **Metric:** Cosine similarity between query and prototype vectors
+- **Threshold:** Configurable confidence threshold (default: 0.15)
+- **Disambiguation:** Highest similarity match above threshold
 
 ### Adaptation Operations
-- **Learn**: `prototype += situation_vector` (bundling)
-- **Unlearn**: `prototype -= situation_vector` (correction)
+- **Learn:** `prototype += situation_vector` (bundling)
+- **Unlearn:** `prototype -= situation_vector` (correction)
 - **These operations happen in O(D) time** where D = dimensionality
 
----
-
-## Validation
+## 🧪 Validation
 
 ```bash
 # Run test suite
@@ -178,9 +176,7 @@ pytest tests/ -v
 pytest tests/ --cov=src --cov-report=html
 ```
 
----
-
-## Privacy & Local Processing
+## 🔒 Privacy & Local Processing
 
 All processing happens locally on the user's machine:
 - No data sent to external servers (LLM integration is optional)
@@ -188,20 +184,43 @@ All processing happens locally on the user's machine:
 - Full user control over what the system learns and remembers
 - Works completely offline
 
----
+## 🎯 Future Directions
 
-## Future Directions
+- [ ] Multimodal context expansion (audio, gesture recognition)
+- [ ] Transfer learning across different users/environments
+- [ ] Formal evaluation of adaptation efficiency vs. traditional approaches
+- [ ] Integration with robotic systems for physical task adaptation
+- [ ] Benchmarking against traditional ML adaptation approaches
 
-- Multimodal context expansion (audio, gesture recognition)
-- Transfer learning across different users/environments
-- Formal evaluation of adaptation efficiency vs. traditional approaches
-- Integration with robotic systems for physical task adaptation
+## 📚 Key References
 
----
+1. **Hyperdimensional Computing:** Kanerva, "Hyperdimensional Computing," Cognitive Computation, 2009
+2. **NVSA Architecture:** Rahimi et al., "Neuro-Vector-Symbolic Architecture," Nature Machine Intelligence, 2022
+3. **Human-in-the-Loop ML:** Amershi et al., "Power to the People: The Role of Humans in Interactive Machine Learning," AI Magazine, 2014
 
-## License
+## 📄 License
 
 MIT License - See [LICENSE](LICENSE) for details.
+
+---
+
+## 📊 Current Progress
+
+| Component | Description | Status |
+|-----------|-------------|--------|
+| HDC Engine | Core vector operations & inference | ✅ Complete |
+| One-Shot Learning | Learn from single examples | ✅ Complete |
+| Neuro-Surgery | Real-time correction mechanism | ✅ Complete |
+| Neural Bar UI | Floating command interface | ✅ Complete |
+| Context Capture | Vision/environment sensing | 🔄 In Progress |
+| Tool Architect | LLM-powered skill generation | 🔄 In Progress |
+| Formal Evaluation | Benchmarking & metrics | 📋 Planned |
+
+---
+
+**Current Status:** 🟡 Active Development
+
+**Last Updated:** January 2025
 
 ---
 
